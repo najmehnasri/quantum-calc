@@ -17,7 +17,8 @@ A modern, responsive web calculator featuring **5 modes**, **Dark/Light themes**
 - Vanilla JavaScript (ES6+, Canvas API, LocalStorage)
 
 ## Live Demo
-[Add your GitHub Pages link here]
+
+(https://najmehnasri.github.io/quantum-calc/)
 
 ## Author
 **Najmeh Nasri** — Computer Engineering Student
